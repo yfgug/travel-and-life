@@ -1,0 +1,28 @@
+{
+  "core": [
+    "modules/tokens.css",
+    "modules/components.css"
+  ],
+  "home": [
+    "modules/home.css",
+    "blog-home-bg.css",
+    "home-field-notes.css",
+    "travel-shelf-20261031.css"
+  ],
+  "reading": [
+    "modules/reading.css"
+  ],
+  "archive": [
+    "modules/archive.css"
+  ],
+  "responsive": [
+    "modules/responsive.css"
+  ],
+  "footprint-map": [
+    "modules/map.css",
+    "footprint-map.css"
+  ],
+  "photo-albums": [
+    "photo-albums.css"
+  ]
+}

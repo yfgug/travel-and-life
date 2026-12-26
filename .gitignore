@@ -1,0 +1,12 @@
+node_modules/
+public/
+.deploy_git/
+.deploy*/
+db.json
+style-build-report.json
+source/css/dist/
+source/js/vendor/pjax.min.js
+.env*
+*.log
+.DS_Store
+Thumbs.db

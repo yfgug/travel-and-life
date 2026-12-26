@@ -1,0 +1,14 @@
+- const fnCount = page.posts.data.length
+- const fnCurrent = Number(page.current) || 1
+- const fnTotal = Number(page.total) || 1
+- const fnMore = fnCurrent < fnTotal
+section.fn-end(aria-labelledby='fn-end-title')
+  .fn-end__eyebrow
+    span FIELD NOTES
+    span.fn-end__folio= String(fnCurrent).padStart(2, '0') + ' / ' + String(fnTotal).padStart(2, '0')
+  h2#fn-end-title.fn-end__title= !fnCount ? '旅程，正要开始。' : fnMore ? '这一页，先记到这里。' : '暂时写到这里，旅途还在继续。'
+  p.fn-end__copy= !fnCount ? '把沿途的风景和琐碎灵感，慢慢收进手记。' : fnMore ? '翻过下一页，继续拾起代码与旅途里的片段。' : '留一点空白，给下次出发和新的灵感。'
+  .fn-end__trace(aria-hidden='true')
+    span
+    i
+    span

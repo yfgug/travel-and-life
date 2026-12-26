@@ -1,0 +1,9 @@
+each side, index in ['left', 'right']
+  .fn-waypoint(class='fn-waypoint--' + side aria-hidden='true')
+    span.fn-waypoint__label= index ? 'TRACE / 02' : 'FIELD / 01'
+    svg(viewBox='0 0 96 300' width='96' height='300' fill='none' focusable='false')
+      path(d='M20 0V58Q20 76 38 76H62Q78 76 78 92V174Q78 192 60 192H40Q20 192 20 212V300')
+      circle(cx='20' cy='58' r='3')
+      circle(cx='78' cy='148' r='3')
+      circle(cx='20' cy='258' r='3')
+    span.fn-waypoint__label= index ? 'X 086 / Y 024' : 'X 014 / Y 028'

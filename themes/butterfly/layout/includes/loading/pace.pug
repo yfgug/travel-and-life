@@ -1,0 +1,21 @@
+script.
+  window.paceOptions = {
+    restartOnPushState: false,
+    restartOnRequestAfter: false,
+    ajax: false,
+    eventLag: false,
+    elements: false,
+    document: true
+  }
+  btf.addGlobalFn('pjaxSend', () => {
+    if (window.Pace) Pace.restart()
+  }, 'pace_restart')
+  btf.addGlobalFn('pjaxComplete', () => {
+    if (window.Pace) Pace.stop()
+  }, 'pace_complete')
+  document.addEventListener('pjax:error', () => {
+    if (window.Pace) Pace.stop()
+  })
+
+link(rel="stylesheet", href=url_for(theme.preloader.pace_css_url || theme.asset.pace_default_css))
+script(src=url_for(theme.asset.pace_js))

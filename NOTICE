@@ -1,0 +1,15 @@
+Travel & Life
+Copyright 2026 yfgug
+
+The site uses a modified copy of Hexo Theme Butterfly 5.5.4 by Jerry and
+contributors (Apache-2.0). See themes/butterfly/LICENSE. Changes include
+post layouts, navigation, reading tools, sharing and the postcard gallery.
+The local release also adjusts the footer and third-party service settings.
+
+The site uses Lucide icon paths and Normalize.css. Their notices and the
+LXGW WenKai font license are included in third-party/. Frontend assets
+under source/assets/vendor/ retain the licenses next to their files.
+
+The code license does not relicense posts, images or other editorial
+material. The author's articles retain their CC BY-NC-SA 4.0 terms.
+Images and third-party works remain with their respective rights holders.

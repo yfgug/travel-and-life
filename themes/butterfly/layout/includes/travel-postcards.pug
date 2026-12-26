@@ -1,0 +1,17 @@
+section.travel-postcards(aria-labelledby='travel-postcards-title')
+  .travel-section-head
+    div
+      p.travel-kicker POSTCARDS / 寄自旅途
+      h2#travel-postcards-title 把路上的风景，寄给日常。
+    a.travel-text-link(href='/gallery/travel-art-postcard/') 看明信片原作 ↗
+  .travel-postcards-track(tabindex='0' aria-label='四张旅行明信片，手机上可左右滑动')
+    - const cards = [{id:'rock',place:'安徽 · 黄山',line:'山石有棱，云自有去处。',to:'huangshan'}, {id:'ridge',place:'江西 · 武功山',line:'沿着山脊，慢慢走远。',to:'wugongshan-shenming'}, {id:'tide',place:'深圳 · 大梅沙',line:'等一朵浪，写下回信。',to:'guangzhou-dameisha'}, {id:'cloud',place:'深圳 · 梅沙',line:'暮色落下，山城亮起。',to:'guangzhou-dameisha'}]
+    each card, index in cards
+      a.travel-postcard(href='/gallery/'+card.to+'/' aria-label=card.place+'：'+card.line+' 打开旅行相册')
+        .travel-postcard-art
+          img(src='/img/travel-shelf-20261031/postcard-'+card.id+'.webp' alt=card.place+'旅行明信片作品' width='600' height='800' loading='lazy' decoding='async')
+        .travel-postcard-caption
+          span.travel-card-place= card.place
+          span.travel-card-line= card.line
+          span.travel-card-number(aria-hidden='true')= '0'+(index+1)
+  p.travel-mobile-hint 左右滑动，翻看四张明信片 →

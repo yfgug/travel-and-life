@@ -1,0 +1,814 @@
+{
+  "version": 1,
+  "total": 48,
+  "albums": [
+    {
+      "title": "旅行拼贴 · Zine",
+      "slug": "travel-art-zine",
+      "category": "视觉创作",
+      "kind": "artwork",
+      "description": "基于旅行照片制作的拼贴作品，摄影部分经过生成式处理。",
+      "count": 4,
+      "photos": [
+        {
+          "id": "01-rock-zine-3caafb6cf2",
+          "src": "/img/albums/travel-art-zine/01-rock-zine-3caafb6cf2-thumb.webp",
+          "thumb": "/img/albums/travel-art-zine/01-rock-zine-3caafb6cf2-thumb.webp",
+          "width": 660,
+          "height": 1100,
+          "thumbWidth": 660,
+          "thumbHeight": 1100,
+          "alt": "旅行拼贴 · Zine · 岩峰树林"
+        },
+        {
+          "id": "02-ridge-zine-a11d3bbd20",
+          "src": "/img/albums/travel-art-zine/02-ridge-zine-a11d3bbd20-thumb.webp",
+          "thumb": "/img/albums/travel-art-zine/02-ridge-zine-a11d3bbd20-thumb.webp",
+          "width": 660,
+          "height": 1100,
+          "thumbWidth": 660,
+          "thumbHeight": 1100,
+          "alt": "旅行拼贴 · Zine · 山脊登山者"
+        },
+        {
+          "id": "03-tide-zine-e3aaecb622",
+          "src": "/img/albums/travel-art-zine/03-tide-zine-e3aaecb622-thumb.webp",
+          "thumb": "/img/albums/travel-art-zine/03-tide-zine-e3aaecb622-thumb.webp",
+          "width": 660,
+          "height": 1100,
+          "thumbWidth": 660,
+          "thumbHeight": 1100,
+          "alt": "旅行拼贴 · Zine · 海浪沙滩"
+        },
+        {
+          "id": "04-cloud-zine-02d4e3916f",
+          "src": "/img/albums/travel-art-zine/04-cloud-zine-02d4e3916f-thumb.webp",
+          "thumb": "/img/albums/travel-art-zine/04-cloud-zine-02d4e3916f-thumb.webp",
+          "width": 660,
+          "height": 1100,
+          "thumbWidth": 660,
+          "thumbHeight": 1100,
+          "alt": "旅行拼贴 · Zine · 暮云山城"
+        }
+      ],
+      "cover": {
+        "id": "01-rock-zine-3caafb6cf2",
+        "src": "/img/albums/travel-art-zine/01-rock-zine-3caafb6cf2-thumb.webp",
+        "thumb": "/img/albums/travel-art-zine/01-rock-zine-3caafb6cf2-thumb.webp",
+        "width": 660,
+        "height": 1100,
+        "thumbWidth": 660,
+        "thumbHeight": 1100,
+        "alt": "旅行拼贴 · Zine · 岩峰树林"
+      }
+    },
+    {
+      "title": "旅行拼贴 · 明信片",
+      "slug": "travel-art-postcard",
+      "category": "视觉创作",
+      "kind": "artwork",
+      "description": "基于旅行照片制作的拼贴作品，摄影部分经过生成式处理。",
+      "count": 4,
+      "photos": [
+        {
+          "id": "01-rock-postcard-b44301f1cf",
+          "src": "/img/albums/travel-art-postcard/01-rock-postcard-b44301f1cf-thumb.webp",
+          "thumb": "/img/albums/travel-art-postcard/01-rock-postcard-b44301f1cf-thumb.webp",
+          "width": 800,
+          "height": 1067,
+          "thumbWidth": 800,
+          "thumbHeight": 1067,
+          "alt": "旅行拼贴 · 明信片 · 岩峰树林"
+        },
+        {
+          "id": "02-ridge-postcard-b8a29ae4c1",
+          "src": "/img/albums/travel-art-postcard/02-ridge-postcard-b8a29ae4c1-thumb.webp",
+          "thumb": "/img/albums/travel-art-postcard/02-ridge-postcard-b8a29ae4c1-thumb.webp",
+          "width": 800,
+          "height": 1067,
+          "thumbWidth": 800,
+          "thumbHeight": 1067,
+          "alt": "旅行拼贴 · 明信片 · 山脊登山者"
+        },
+        {
+          "id": "03-tide-postcard-00eeba47b4",
+          "src": "/img/albums/travel-art-postcard/03-tide-postcard-00eeba47b4-thumb.webp",
+          "thumb": "/img/albums/travel-art-postcard/03-tide-postcard-00eeba47b4-thumb.webp",
+          "width": 800,
+          "height": 1067,
+          "thumbWidth": 800,
+          "thumbHeight": 1067,
+          "alt": "旅行拼贴 · 明信片 · 海浪沙滩"
+        },
+        {
+          "id": "04-cloud-postcard-c6e382173e",
+          "src": "/img/albums/travel-art-postcard/04-cloud-postcard-c6e382173e-thumb.webp",
+          "thumb": "/img/albums/travel-art-postcard/04-cloud-postcard-c6e382173e-thumb.webp",
+          "width": 800,
+          "height": 1067,
+          "thumbWidth": 800,
+          "thumbHeight": 1067,
+          "alt": "旅行拼贴 · 明信片 · 暮云山城"
+        }
+      ],
+      "cover": {
+        "id": "01-rock-postcard-b44301f1cf",
+        "src": "/img/albums/travel-art-postcard/01-rock-postcard-b44301f1cf-thumb.webp",
+        "thumb": "/img/albums/travel-art-postcard/01-rock-postcard-b44301f1cf-thumb.webp",
+        "width": 800,
+        "height": 1067,
+        "thumbWidth": 800,
+        "thumbHeight": 1067,
+        "alt": "旅行拼贴 · 明信片 · 岩峰树林"
+      }
+    },
+    {
+      "title": "武功山沈明线",
+      "slug": "wugongshan-shenming",
+      "category": "山野徒步",
+      "count": 6,
+      "photos": [
+        {
+          "id": "018-0e231e1fa6",
+          "src": "/img/albums/wugongshan-shenming/018-0e231e1fa6-thumb.webp",
+          "thumb": "/img/albums/wugongshan-shenming/018-0e231e1fa6-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "武功山沈明线 · 1"
+        },
+        {
+          "id": "010-0a9f1e014c",
+          "src": "/img/albums/wugongshan-shenming/010-0a9f1e014c-thumb.webp",
+          "thumb": "/img/albums/wugongshan-shenming/010-0a9f1e014c-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "武功山沈明线 · 2"
+        },
+        {
+          "id": "002-bfdf2f1294",
+          "src": "/img/albums/wugongshan-shenming/002-bfdf2f1294-thumb.webp",
+          "thumb": "/img/albums/wugongshan-shenming/002-bfdf2f1294-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "武功山沈明线 · 3"
+        },
+        {
+          "id": "032-215c3a7b64",
+          "src": "/img/albums/wugongshan-shenming/032-215c3a7b64-thumb.webp",
+          "thumb": "/img/albums/wugongshan-shenming/032-215c3a7b64-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "武功山沈明线 · 4"
+        },
+        {
+          "id": "042-68b54c769d",
+          "src": "/img/albums/wugongshan-shenming/042-68b54c769d-thumb.webp",
+          "thumb": "/img/albums/wugongshan-shenming/042-68b54c769d-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "武功山沈明线 · 5"
+        },
+        {
+          "id": "050-fd541f09c7",
+          "src": "/img/albums/wugongshan-shenming/050-fd541f09c7-thumb.webp",
+          "thumb": "/img/albums/wugongshan-shenming/050-fd541f09c7-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "武功山沈明线 · 6"
+        }
+      ],
+      "cover": {
+        "id": "018-0e231e1fa6",
+        "src": "/img/albums/wugongshan-shenming/018-0e231e1fa6-thumb.webp",
+        "thumb": "/img/albums/wugongshan-shenming/018-0e231e1fa6-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "武功山沈明线 · 1"
+      }
+    },
+    {
+      "title": "武功山景区",
+      "slug": "wugongshan-scenic",
+      "category": "山野徒步",
+      "count": 2,
+      "photos": [
+        {
+          "id": "015-2eff50ca25",
+          "src": "/img/albums/wugongshan-scenic/015-2eff50ca25-thumb.webp",
+          "thumb": "/img/albums/wugongshan-scenic/015-2eff50ca25-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "武功山景区 · 1"
+        },
+        {
+          "id": "022-12f4416fb1",
+          "src": "/img/albums/wugongshan-scenic/022-12f4416fb1-thumb.webp",
+          "thumb": "/img/albums/wugongshan-scenic/022-12f4416fb1-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "武功山景区 · 2"
+        }
+      ],
+      "cover": {
+        "id": "015-2eff50ca25",
+        "src": "/img/albums/wugongshan-scenic/015-2eff50ca25-thumb.webp",
+        "thumb": "/img/albums/wugongshan-scenic/015-2eff50ca25-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "武功山景区 · 1"
+      }
+    },
+    {
+      "title": "黄山",
+      "slug": "huangshan",
+      "category": "山野徒步",
+      "count": 2,
+      "photos": [
+        {
+          "id": "001-a208d6d2ba",
+          "src": "/img/albums/huangshan/001-a208d6d2ba-thumb.webp",
+          "thumb": "/img/albums/huangshan/001-a208d6d2ba-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "黄山 · 1"
+        },
+        {
+          "id": "022-036a098a59",
+          "src": "/img/albums/huangshan/022-036a098a59-thumb.webp",
+          "thumb": "/img/albums/huangshan/022-036a098a59-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "黄山 · 2"
+        }
+      ],
+      "cover": {
+        "id": "001-a208d6d2ba",
+        "src": "/img/albums/huangshan/001-a208d6d2ba-thumb.webp",
+        "thumb": "/img/albums/huangshan/001-a208d6d2ba-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "黄山 · 1"
+      }
+    },
+    {
+      "title": "南太行",
+      "slug": "nantaihang",
+      "category": "山野徒步",
+      "count": 6,
+      "photos": [
+        {
+          "id": "024-3dde25fbc6",
+          "src": "/img/albums/nantaihang/024-3dde25fbc6-thumb.webp",
+          "thumb": "/img/albums/nantaihang/024-3dde25fbc6-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "南太行 · 1"
+        },
+        {
+          "id": "044-ce389d3f0c",
+          "src": "/img/albums/nantaihang/044-ce389d3f0c-thumb.webp",
+          "thumb": "/img/albums/nantaihang/044-ce389d3f0c-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "南太行 · 2"
+        },
+        {
+          "id": "008-1f28b04b27",
+          "src": "/img/albums/nantaihang/008-1f28b04b27-thumb.webp",
+          "thumb": "/img/albums/nantaihang/008-1f28b04b27-thumb.webp",
+          "width": 600,
+          "height": 800,
+          "thumbWidth": 600,
+          "thumbHeight": 800,
+          "alt": "南太行 · 3"
+        },
+        {
+          "id": "002-b67c341150",
+          "src": "/img/albums/nantaihang/002-b67c341150-thumb.webp",
+          "thumb": "/img/albums/nantaihang/002-b67c341150-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "南太行 · 4"
+        },
+        {
+          "id": "020-3babb01860",
+          "src": "/img/albums/nantaihang/020-3babb01860-thumb.webp",
+          "thumb": "/img/albums/nantaihang/020-3babb01860-thumb.webp",
+          "width": 600,
+          "height": 800,
+          "thumbWidth": 600,
+          "thumbHeight": 800,
+          "alt": "南太行 · 5"
+        },
+        {
+          "id": "038-460257843f",
+          "src": "/img/albums/nantaihang/038-460257843f-thumb.webp",
+          "thumb": "/img/albums/nantaihang/038-460257843f-thumb.webp",
+          "width": 600,
+          "height": 800,
+          "thumbWidth": 600,
+          "thumbHeight": 800,
+          "alt": "南太行 · 6"
+        }
+      ],
+      "cover": {
+        "id": "024-3dde25fbc6",
+        "src": "/img/albums/nantaihang/024-3dde25fbc6-thumb.webp",
+        "thumb": "/img/albums/nantaihang/024-3dde25fbc6-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "南太行 · 1"
+      }
+    },
+    {
+      "title": "三清山",
+      "slug": "sanqingshan",
+      "category": "山野徒步",
+      "count": 2,
+      "photos": [
+        {
+          "id": "007-ddd2f61031",
+          "src": "/img/albums/sanqingshan/007-ddd2f61031-thumb.webp",
+          "thumb": "/img/albums/sanqingshan/007-ddd2f61031-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "三清山 · 1"
+        },
+        {
+          "id": "012-bd54dff703",
+          "src": "/img/albums/sanqingshan/012-bd54dff703-thumb.webp",
+          "thumb": "/img/albums/sanqingshan/012-bd54dff703-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "三清山 · 2"
+        }
+      ],
+      "cover": {
+        "id": "007-ddd2f61031",
+        "src": "/img/albums/sanqingshan/007-ddd2f61031-thumb.webp",
+        "thumb": "/img/albums/sanqingshan/007-ddd2f61031-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "三清山 · 1"
+      }
+    },
+    {
+      "title": "庐山",
+      "slug": "lushan",
+      "category": "山野徒步",
+      "count": 2,
+      "photos": [
+        {
+          "id": "009-01abdba392",
+          "src": "/img/albums/lushan/009-01abdba392-thumb.webp",
+          "thumb": "/img/albums/lushan/009-01abdba392-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "庐山 · 1"
+        },
+        {
+          "id": "005-d99f6cf93e",
+          "src": "/img/albums/lushan/005-d99f6cf93e-thumb.webp",
+          "thumb": "/img/albums/lushan/005-d99f6cf93e-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "庐山 · 2"
+        }
+      ],
+      "cover": {
+        "id": "009-01abdba392",
+        "src": "/img/albums/lushan/009-01abdba392-thumb.webp",
+        "thumb": "/img/albums/lushan/009-01abdba392-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "庐山 · 1"
+      }
+    },
+    {
+      "title": "泰山",
+      "slug": "taishan",
+      "category": "山野徒步",
+      "count": 2,
+      "photos": [
+        {
+          "id": "008-8ec5ec15f5",
+          "src": "/img/albums/taishan/008-8ec5ec15f5-thumb.webp",
+          "thumb": "/img/albums/taishan/008-8ec5ec15f5-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "泰山 · 1"
+        },
+        {
+          "id": "012-28c7da8508",
+          "src": "/img/albums/taishan/012-28c7da8508-thumb.webp",
+          "thumb": "/img/albums/taishan/012-28c7da8508-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "泰山 · 2"
+        }
+      ],
+      "cover": {
+        "id": "008-8ec5ec15f5",
+        "src": "/img/albums/taishan/008-8ec5ec15f5-thumb.webp",
+        "thumb": "/img/albums/taishan/008-8ec5ec15f5-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "泰山 · 1"
+      }
+    },
+    {
+      "title": "灵岩寺",
+      "slug": "lingyan-temple",
+      "category": "城市与古迹",
+      "count": 2,
+      "photos": [
+        {
+          "id": "005-f15d2f7a8f",
+          "src": "/img/albums/lingyan-temple/005-f15d2f7a8f-thumb.webp",
+          "thumb": "/img/albums/lingyan-temple/005-f15d2f7a8f-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "灵岩寺 · 1"
+        },
+        {
+          "id": "008-7b87d4b453",
+          "src": "/img/albums/lingyan-temple/008-7b87d4b453-thumb.webp",
+          "thumb": "/img/albums/lingyan-temple/008-7b87d4b453-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "灵岩寺 · 2"
+        }
+      ],
+      "cover": {
+        "id": "005-f15d2f7a8f",
+        "src": "/img/albums/lingyan-temple/005-f15d2f7a8f-thumb.webp",
+        "thumb": "/img/albums/lingyan-temple/005-f15d2f7a8f-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "灵岩寺 · 1"
+      }
+    },
+    {
+      "title": "洛阳",
+      "slug": "luoyang",
+      "category": "城市与古迹",
+      "count": 2,
+      "photos": [
+        {
+          "id": "018-6d04dfbaae",
+          "src": "/img/albums/luoyang/018-6d04dfbaae-thumb.webp",
+          "thumb": "/img/albums/luoyang/018-6d04dfbaae-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "洛阳 · 1"
+        },
+        {
+          "id": "006-0c7583911b",
+          "src": "/img/albums/luoyang/006-0c7583911b-thumb.webp",
+          "thumb": "/img/albums/luoyang/006-0c7583911b-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "洛阳 · 2"
+        }
+      ],
+      "cover": {
+        "id": "018-6d04dfbaae",
+        "src": "/img/albums/luoyang/018-6d04dfbaae-thumb.webp",
+        "thumb": "/img/albums/luoyang/018-6d04dfbaae-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "洛阳 · 1"
+      }
+    },
+    {
+      "title": "西安",
+      "slug": "xian",
+      "category": "城市与古迹",
+      "count": 2,
+      "photos": [
+        {
+          "id": "011-9685901e53",
+          "src": "/img/albums/xian/011-9685901e53-thumb.webp",
+          "thumb": "/img/albums/xian/011-9685901e53-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "西安 · 1"
+        },
+        {
+          "id": "001-cc48b25ff2",
+          "src": "/img/albums/xian/001-cc48b25ff2-thumb.webp",
+          "thumb": "/img/albums/xian/001-cc48b25ff2-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "西安 · 2"
+        }
+      ],
+      "cover": {
+        "id": "011-9685901e53",
+        "src": "/img/albums/xian/011-9685901e53-thumb.webp",
+        "thumb": "/img/albums/xian/011-9685901e53-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "西安 · 1"
+      }
+    },
+    {
+      "title": "澳门",
+      "slug": "macau",
+      "category": "城市与古迹",
+      "count": 2,
+      "photos": [
+        {
+          "id": "019-8ea1709b73",
+          "src": "/img/albums/macau/019-8ea1709b73-thumb.webp",
+          "thumb": "/img/albums/macau/019-8ea1709b73-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "澳门 · 1"
+        },
+        {
+          "id": "037-d05e7bb25d",
+          "src": "/img/albums/macau/037-d05e7bb25d-thumb.webp",
+          "thumb": "/img/albums/macau/037-d05e7bb25d-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "澳门 · 2"
+        }
+      ],
+      "cover": {
+        "id": "019-8ea1709b73",
+        "src": "/img/albums/macau/019-8ea1709b73-thumb.webp",
+        "thumb": "/img/albums/macau/019-8ea1709b73-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "澳门 · 1"
+      }
+    },
+    {
+      "title": "香港",
+      "slug": "hong-kong",
+      "category": "城市与古迹",
+      "count": 2,
+      "photos": [
+        {
+          "id": "044-556c3c85bf",
+          "src": "/img/albums/hong-kong/044-556c3c85bf-thumb.webp",
+          "thumb": "/img/albums/hong-kong/044-556c3c85bf-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "香港 · 1"
+        },
+        {
+          "id": "009-81c249f21a",
+          "src": "/img/albums/hong-kong/009-81c249f21a-thumb.webp",
+          "thumb": "/img/albums/hong-kong/009-81c249f21a-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "香港 · 2"
+        }
+      ],
+      "cover": {
+        "id": "044-556c3c85bf",
+        "src": "/img/albums/hong-kong/044-556c3c85bf-thumb.webp",
+        "thumb": "/img/albums/hong-kong/044-556c3c85bf-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "香港 · 1"
+      }
+    },
+    {
+      "title": "广州",
+      "slug": "guangzhou",
+      "category": "城市与古迹",
+      "count": 2,
+      "photos": [
+        {
+          "id": "001-247012c8c2",
+          "src": "/img/albums/guangzhou/001-247012c8c2-thumb.webp",
+          "thumb": "/img/albums/guangzhou/001-247012c8c2-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "广州 · 1"
+        },
+        {
+          "id": "008-54da6b2eac",
+          "src": "/img/albums/guangzhou/008-54da6b2eac-thumb.webp",
+          "thumb": "/img/albums/guangzhou/008-54da6b2eac-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "广州 · 2"
+        }
+      ],
+      "cover": {
+        "id": "001-247012c8c2",
+        "src": "/img/albums/guangzhou/001-247012c8c2-thumb.webp",
+        "thumb": "/img/albums/guangzhou/001-247012c8c2-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "广州 · 1"
+      }
+    },
+    {
+      "title": "深圳大梅沙",
+      "slug": "guangzhou-dameisha",
+      "category": "城市与古迹",
+      "count": 2,
+      "photos": [
+        {
+          "id": "012-55dac82507",
+          "src": "/img/albums/guangzhou-dameisha/012-55dac82507-thumb.webp",
+          "thumb": "/img/albums/guangzhou-dameisha/012-55dac82507-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "深圳大梅沙 · 1"
+        },
+        {
+          "id": "023-1ca407add3",
+          "src": "/img/albums/guangzhou-dameisha/023-1ca407add3-thumb.webp",
+          "thumb": "/img/albums/guangzhou-dameisha/023-1ca407add3-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "深圳大梅沙 · 2"
+        }
+      ],
+      "cover": {
+        "id": "012-55dac82507",
+        "src": "/img/albums/guangzhou-dameisha/012-55dac82507-thumb.webp",
+        "thumb": "/img/albums/guangzhou-dameisha/012-55dac82507-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "thumbWidth": 800,
+        "thumbHeight": 600,
+        "alt": "深圳大梅沙 · 1"
+      }
+    },
+    {
+      "title": "南昌",
+      "slug": "nanchang",
+      "category": "城市与古迹",
+      "count": 2,
+      "photos": [
+        {
+          "id": "006-b316ba758a",
+          "src": "/img/albums/nanchang/006-b316ba758a-thumb.webp",
+          "thumb": "/img/albums/nanchang/006-b316ba758a-thumb.webp",
+          "width": 600,
+          "height": 800,
+          "thumbWidth": 600,
+          "thumbHeight": 800,
+          "alt": "南昌 · 1"
+        },
+        {
+          "id": "002-55184c2652",
+          "src": "/img/albums/nanchang/002-55184c2652-thumb.webp",
+          "thumb": "/img/albums/nanchang/002-55184c2652-thumb.webp",
+          "width": 600,
+          "height": 800,
+          "thumbWidth": 600,
+          "thumbHeight": 800,
+          "alt": "南昌 · 2"
+        }
+      ],
+      "cover": {
+        "id": "006-b316ba758a",
+        "src": "/img/albums/nanchang/006-b316ba758a-thumb.webp",
+        "thumb": "/img/albums/nanchang/006-b316ba758a-thumb.webp",
+        "width": 600,
+        "height": 800,
+        "thumbWidth": 600,
+        "thumbHeight": 800,
+        "alt": "南昌 · 1"
+      }
+    },
+    {
+      "title": "南京",
+      "slug": "nanjing",
+      "category": "城市与古迹",
+      "count": 2,
+      "photos": [
+        {
+          "id": "006-69106f533e",
+          "src": "/img/albums/nanjing/006-69106f533e-thumb.webp",
+          "thumb": "/img/albums/nanjing/006-69106f533e-thumb.webp",
+          "width": 600,
+          "height": 800,
+          "thumbWidth": 600,
+          "thumbHeight": 800,
+          "alt": "南京 · 1"
+        },
+        {
+          "id": "002-4f88637d2e",
+          "src": "/img/albums/nanjing/002-4f88637d2e-thumb.webp",
+          "thumb": "/img/albums/nanjing/002-4f88637d2e-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "thumbWidth": 800,
+          "thumbHeight": 600,
+          "alt": "南京 · 2"
+        }
+      ],
+      "cover": {
+        "id": "006-69106f533e",
+        "src": "/img/albums/nanjing/006-69106f533e-thumb.webp",
+        "thumb": "/img/albums/nanjing/006-69106f533e-thumb.webp",
+        "width": 600,
+        "height": 800,
+        "thumbWidth": 600,
+        "thumbHeight": 800,
+        "alt": "南京 · 1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+- const { effect, source, sub, typed_option } = theme.subtitle
+- let subContent = sub || new Array()
+
+script.
+  window.typedJSFn = {
+    init: str => {
+      window.typed = new Typed('#subtitle', Object.assign({
+        strings: str,
+        startDelay: 300,
+        typeSpeed: 150,
+        loop: true,
+        backSpeed: 50,
+      }, !{JSON.stringify(typed_option)}))
+    },
+    run: subtitleType => {
+      if (!{effect}) {
+        if (typeof Typed === 'function') {
+          subtitleType()
+        } else {
+          btf.getScript('!{url_for(theme.asset.typed)}').then(subtitleType)
+        }
+      } else {
+        subtitleType()
+      }
+    },
+    processSubtitle: (content, extraContents = []) => {
+      if (!{effect}) {
+        const sub = !{JSON.stringify(subContent)}.slice()
+
+        // Combine content and extraContents into a single string
+        const main = typeof content === 'string' ? content :
+          (Array.isArray(content) ? content[0] : '')
+        const parts = [main, ...extraContents].filter(Boolean)
+        const combined = parts.join(' — ')
+
+        if (combined) {
+          sub.unshift(combined)
+        }
+
+        sub.length > 0 && typedJSFn.init(sub)
+      } else {
+        const main = typeof content === 'string' ? content :
+          (Array.isArray(content) && content.length > 0 ? content[0] : '')
+        const extra = extraContents.join(' ')
+        const subtitleEl = document.getElementById('subtitle')
+        if (subtitleEl) subtitleEl.textContent = [main, extra].filter(Boolean).join(' — ')
+      }
+    }
+  }
+  btf.addGlobalFn('pjaxSendOnce', () => {
+    if (window.typed && typeof window.typed.destroy === 'function') window.typed.destroy()
+  }, 'typedDestroy')
+
+case source
+  when 1
+    script.
+      (function startSubtitle () {
+        var el = document.getElementById('subtitle')
+        if (!el) { setTimeout(startSubtitle, 50); return }
+
+        if (window.typed && typeof window.typed.destroy === 'function') window.typed.destroy()
+
+        var runToken = Date.now()
+        el.dataset.typedToken = String(runToken)
+        var timers = []
+        var seen = new Set()
+        var stringList = !{JSON.stringify(subContent)}.slice()
+        var listPos = 0
+        var charPos = 0
+        var typing = true
+        var fetching = false
+        var quoteControllers = []
+        var waitCount = 0
+        var fallbackIndex = 0
+        var typedOptions = !{JSON.stringify(typed_option || {})}
+        var typeSpeed = Number(typedOptions.typeSpeed) || 72
+        var backSpeed = Number(typedOptions.backSpeed) || 26
+        var backDelay = Number(typedOptions.backDelay) || 1200
+        var startDelay = typedOptions.startDelay !== undefined ? Number(typedOptions.startDelay) : 80
+
+        function isAlive () { return el.dataset.typedToken === String(runToken) }
+
+        function schedule (fn, delay) {
+          var timer = setTimeout(function () {
+            timers = timers.filter(function (item) { return item !== timer })
+            fn()
+          }, delay)
+          timers.push(timer)
+          return timer
+        }
+
+        function clearTimers () {
+          timers.forEach(function (timer) { clearTimeout(timer) })
+          timers = []
+        }
+
+        window.typed = {
+          destroy: function () {
+            el.dataset.typedToken = '0'
+            clearTimers()
+            quoteControllers.forEach(function (controller) { controller.abort() })
+            quoteControllers = []
+            document.querySelectorAll('.typed-cursor').forEach(function (cursor) { cursor.remove() })
+            el.textContent = ''
+          }
+        }
+
+        var parent = el.parentNode
+        if (parent) parent.querySelectorAll('.typed-cursor').forEach(function (cursor) { cursor.remove() })
+        if (parent && !parent.querySelector('.typed-cursor')) {
+          var cursor = document.createElement('span')
+          cursor.className = 'typed-cursor'
+          cursor.textContent = '|'
+          parent.insertBefore(cursor, el.nextSibling)
+        }
+
+        function pushLine (line) {
+          if (!line || typeof line !== 'string') return
+          stringList.push(line)
+        }
+
+        function pushFallbackLine () {
+          var remoteFallback = !{JSON.stringify(subContent)}
+          if (!remoteFallback.length) remoteFallback = ['记录每一次出发']
+          var text = remoteFallback[fallbackIndex % remoteFallback.length]
+          fallbackIndex++
+          pushLine(text + ' — 远程连接 #' + fallbackIndex)
+        }
+
+        function compactQueue () {
+          if (listPos > 50) {
+            stringList = stringList.slice(listPos)
+            listPos = 0
+          }
+        }
+
+        function fetchQuotes (count) {
+          if (fetching) return
+          fetching = true
+          var fetched = 0
+          var attempts = 0
+          function fetchOne () {
+            if (!isAlive()) { fetching = false; return }
+            if (fetched >= count) {
+              fetching = false
+              waitCount = 0
+              return
+            }
+            if (attempts >= count * 2) {
+              fetching = false
+              if (listPos >= stringList.length) pushFallbackLine()
+              return
+            }
+            attempts++
+            var controller = new AbortController()
+            quoteControllers.push(controller)
+            var deadline = setTimeout(function () { controller.abort() }, 6000)
+            fetch('https://v1.hitokoto.cn?encode=json&t=' + Date.now() + Math.random(), { cache: 'no-store', signal: controller.signal })
+              .then(function (r) { return r.json() })
+              .then(function (d) {
+                if (!isAlive()) return
+                if (seen.has(d.id)) { schedule(fetchOne, 120); return }
+                seen.add(d.id)
+                if (seen.size > 500) seen.clear()
+                pushLine(d.hitokoto + ' — 出自 ' + d.from)
+                fetched++
+                schedule(fetchOne, 120)
+              })
+              .catch(function () {
+                if (!isAlive()) return
+                if (attempts < count * 2) schedule(fetchOne, 500)
+                else {
+                  fetching = false
+                  if (listPos >= stringList.length) pushFallbackLine()
+                }
+              })
+              .finally(function () {
+                clearTimeout(deadline)
+                quoteControllers = quoteControllers.filter(function (item) { return item !== controller })
+              })
+          }
+          fetchOne()
+        }
+
+        var currentStr = ''
+
+        function ensureQueue () {
+          if ((stringList.length - listPos) < 3) fetchQuotes(1)
+        }
+
+        function prepareCurrentString () {
+          ensureQueue()
+          if (listPos >= stringList.length) {
+            waitCount++
+            if (waitCount > 40 && !fetching) {
+              pushFallbackLine()
+              waitCount = 0
+            }
+            schedule(tick, 60)
+            return false
+          }
+          currentStr = stringList[listPos]
+          charPos = 0
+          typing = true
+          waitCount = 0
+          return true
+        }
+
+        function tick () {
+          if (!isAlive()) return
+          if (!currentStr && !prepareCurrentString()) return
+
+          if (typing) {
+            if (charPos < currentStr.length) {
+              charPos++
+              el.textContent = currentStr.substring(0, charPos)
+              schedule(tick, typeSpeed)
+            } else {
+              typing = false
+              schedule(tick, backDelay)
+            }
+          } else {
+            if (charPos > 0) {
+              charPos--
+              el.textContent = currentStr.substring(0, charPos)
+              schedule(tick, backSpeed)
+            } else {
+              listPos++
+              compactQueue()
+              currentStr = ''
+              ensureQueue()
+              schedule(tick, 300)
+            }
+          }
+        }
+
+        fetchQuotes(1)
+        schedule(function () {
+          if (isAlive() && stringList.length === 0 && !currentStr) pushFallbackLine()
+        }, 900)
+        schedule(tick, startDelay)
+      })()
+
+  when 2
+    script.
+      function subtitleType () {
+        fetch('https://v.api.aa1.cn/api/yiyan/index.php')
+          .then(response => response.text())
+          .then(data => {
+            const reg = /<p>(.*?)<\/p>/g
+            const result = reg.exec(data)
+            if (result && result[1]) {
+              typedJSFn.processSubtitle(result[1])
+            } else {
+              throw new Error('Failed to parse the return value of the Yiyan API')
+            }
+          })
+          .catch(err => {
+            console.error('Failed to get the Yiyan API:', err)
+            typedJSFn.processSubtitle(!{JSON.stringify(subContent.length)})
+          })
+      }
+      typedJSFn.run(subtitleType)
+
+  when 3
+    script.
+      function subtitleType () {
+        btf.getScript('https://sdk.jinrishici.com/v2/browser/jinrishici.js')
+          .then(() => {
+            jinrishici.load(result => {
+              if (result && result.data && result.data.content) {
+                typedJSFn.processSubtitle(result.data.content)
+              } else {
+                throw new Error('Failed to parse the return value of Jinrishici API')
+              }
+            })
+          })
+          .catch(err => {
+            console.error('Failed to get the Jinrishici API:', err)
+            typedJSFn.processSubtitle(!{JSON.stringify(subContent.length)})
+          })
+      }
+      typedJSFn.run(subtitleType)
+
+  default
+    if subContent.length > 0
+      script.
+        function subtitleType () {
+          typedJSFn.processSubtitle(!{JSON.stringify(subContent)})
+        }
+        typedJSFn.run(subtitleType)

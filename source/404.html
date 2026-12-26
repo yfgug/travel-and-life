@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1f1e1d">
+  <title>404 | 路标不见了</title>
+  <link rel="preconnect" href="https://registry.npmmirror.com" crossorigin>
+  <link rel="stylesheet" href="/assets/vendor/loading-20261028/wenkai/lxgwwenkai-regular.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/assets/vendor/loading-20261028/wenkai/lxgwwenkai-bold.css" media="print" onload="this.media='all'">
+  <script>
+    (() => {
+      const rescueRoutes = {
+        "/2026/06/13/thu-bdc2026-experiment-log/": "content-20260613"
+      };
+      const path = location.pathname.replace(/\/index\.html$/, "/").replace(/\/?$/, "/");
+      if (rescueRoutes[path] && !location.search) {
+        location.replace(`${path}?v=${encodeURIComponent(rescueRoutes[path])}`);
+      }
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #eae7df;
+      --muted: rgba(234, 231, 223, .74);
+      --line: rgba(234, 231, 223, .18);
+      --accent: #8fbca3;
+      --accent-2: #db9670;
+      --deep: #1f1e1d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      width: 100%;
+      min-height: 100%;
+      margin: 0;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+      overflow-x: hidden;
+      font-family: "LXGW WenKai", Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        linear-gradient(115deg, rgba(26, 24, 22, .93), rgba(26, 24, 22, .54) 50%, rgba(26, 24, 22, .88)),
+        url("/img/hero-bg.jpg") center / cover fixed;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,.62), transparent 78%);
+    }
+
+    main {
+      width: min(1120px, calc(100% - 40px));
+      min-height: min(760px, calc(100vh - 40px));
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(300px, .9fr);
+      align-items: center;
+      gap: clamp(28px, 6vw, 86px);
+      padding: clamp(28px, 6vw, 76px) 0;
+    }
+
+    .code {
+      display: inline-grid;
+      place-items: center;
+      width: clamp(150px, 24vw, 268px);
+      aspect-ratio: 1;
+      border: 1px solid var(--line);
+      border-radius: 32px;
+      background: rgba(255, 255, 255, .08);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .2);
+      backdrop-filter: blur(22px);
+      font-size: clamp(3.8rem, 12vw, 8.8rem);
+      font-weight: 900;
+      letter-spacing: 0;
+      line-height: 1;
+      animation: float 5.2s ease-in-out infinite;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: .9rem;
+      letter-spacing: 0;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 36px;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    }
+
+    h1 {
+      max-width: 680px;
+      margin: 0;
+      font-size: clamp(2.3rem, 7vw, 6.5rem);
+      line-height: .98;
+      letter-spacing: 0;
+      text-wrap: balance;
+    }
+
+    p {
+      max-width: 620px;
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 2vw, 1.18rem);
+      line-height: 1.9;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 34px;
+    }
+
+    a {
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0 18px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--ink);
+      text-decoration: none;
+      background: rgba(255, 255, 255, .1);
+      backdrop-filter: blur(14px);
+      transition: transform .2s ease, border-color .2s ease, background .2s ease;
+    }
+
+    a:hover,
+    a:focus-visible {
+      transform: translateY(-2px);
+      border-color: rgba(143, 188, 163, .7);
+      background: rgba(143, 188, 163, .16);
+      outline: none;
+    }
+
+    .panel {
+      align-self: stretch;
+      min-height: 360px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      overflow: hidden;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, .14), rgba(255, 255, 255, .05)),
+        url("/img/nantaihang.jpg") center / cover;
+      box-shadow: 0 28px 96px rgba(0, 0, 0, .35);
+      position: relative;
+    }
+
+    .panel::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(26, 24, 22, .86), transparent 58%);
+    }
+
+    .log {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 20px;
+      z-index: 1;
+      display: grid;
+      gap: 10px;
+      color: rgba(240, 236, 228, .85);
+      font: 500 .9rem/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    .log span {
+      width: fit-content;
+      max-width: 100%;
+      padding: 8px 10px;
+      border: 1px solid rgba(255, 255, 255, .16);
+      border-radius: 12px;
+      background: rgba(0, 0, 0, .28);
+    }
+
+    .cursor::after {
+      content: "";
+      display: inline-block;
+      width: 7px;
+      height: 1em;
+      margin-left: 4px;
+      vertical-align: -2px;
+      background: var(--accent);
+      animation: blink 1s steps(2, start) infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(-1deg); }
+      50% { transform: translateY(-14px) rotate(1deg); }
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    @media (max-width: 760px) {
+      body {
+        place-items: start center;
+        background-attachment: scroll;
+      }
+
+      main {
+        min-height: 100vh;
+        grid-template-columns: 1fr;
+        gap: 26px;
+        padding: 34px 0 28px;
+      }
+
+      .code {
+        width: 128px;
+        border-radius: 24px;
+      }
+
+      .panel {
+        min-height: 260px;
+        order: -1;
+      }
+
+      nav a {
+        flex: 1 1 138px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section aria-labelledby="not-found-title">
+      <div class="code" aria-hidden="true">404</div>
+      <p class="eyebrow">PAGE NOT FOUND</p>
+      <h1 id="not-found-title">路标不见了，但主页还亮着。</h1>
+      <p>这不是一篇博客，只是一个专门接住失效链接的错误页。回首页、翻归档，或者从分类里重新找路都行。</p>
+      <nav aria-label="404 navigation">
+        <a href="/">回到首页</a>
+        <a href="/archives/">看归档</a>
+        <a href="/categories/">按分类找</a>
+      </nav>
+    </section>
+
+    <aside class="panel" aria-label="404 visual">
+      <div class="log">
+        <span>route.check("/404.html")</span>
+        <span>status: no article matched</span>
+        <span class="cursor">redirect options ready</span>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

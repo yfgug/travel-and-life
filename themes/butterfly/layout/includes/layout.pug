@@ -1,0 +1,67 @@
+- var globalPageType = getPageType(page, is_home)
+- var htmlClassHideAside = theme.aside.enable && theme.aside.hide ? 'hide-aside' : ''
+- page.aside = globalPageType === 'archive' ? theme.aside.display.archive: globalPageType === 'category' ? theme.aside.display.category : globalPageType === 'tag' ? theme.aside.display.tag : page.aside
+- var hideAside = !theme.aside.enable || page.aside === false ? 'hide-aside' : ''
+- var pageType = globalPageType === 'post' ? 'post' : 'page'
+- pageType = page.type ? pageType + ' type-' + page.type : pageType
+
+doctype html
+html(lang=config.language data-theme=theme.display_mode class=[htmlClassHideAside, 'field-notes-background'])
+  head
+    include ./head.pug
+  body
+    !=partial('includes/loading/index', {}, {cache: true})
+
+    if theme.background
+      if !Array.isArray(theme.background)
+        #web_bg.bg-animation(style=getBgPath(theme.background))
+      else
+        #web_bg.bg-animation
+        - const bgStyleArr = theme.background.map(getBgPath)
+        script.
+          (() => {
+            const arr = !{JSON.stringify(bgStyleArr)}
+            const webBgDiv = document.getElementById('web_bg')
+
+            const setRandomBg = () => {
+              webBgDiv.style = arr[Math.floor(Math.random() * arr.length)]
+              requestAnimationFrame(() => webBgDiv.classList.add('bg-animation'))
+            }
+
+            document.addEventListener('pjax:send', () => {
+              webBgDiv.style = ''
+              webBgDiv.classList.remove('bg-animation')
+            })
+
+            document.addEventListener('pjax:complete', setRandomBg)
+            document.addEventListener('DOMContentLoaded', setRandomBg)
+          })()
+
+    !=partial('includes/sidebar', {}, {cache: true})
+
+    #body-wrap(class=[pageType, globalPageType === 'home' ? 'home-field-notes' : ''])
+      //- Inside the PJAX-replaced container so direct and soft visits share styles.
+      if globalPageType === 'home'
+        link(rel='stylesheet' data-page-style href='/css/dist/home.min.css?v=20261031-modules-1')
+      else
+        link(rel='stylesheet' data-page-style href='/css/dist/reading.min.css?v=20261031-modules-1')
+        if ['archive', 'tag', 'category'].includes(globalPageType)
+          link(rel='stylesheet' data-page-style href='/css/dist/archive.min.css?v=20261031-modules-1')
+      link(rel='stylesheet' data-page-style href='/css/dist/responsive.min.css?v=20261031-modules-1')
+      include ./header/index.pug
+
+      main#content-inner.layout(class=[hideAside, globalPageType === 'home' && theme.aside.mobile === false ? 'fn-aside-desktop-only' : ''])
+        if body
+          div!= body
+        else
+          block content
+          if theme.aside.enable && page.aside !== false
+            include widget/index.pug
+
+      - const footerBg = theme.footer_img
+      - const footer_bg = footerBg ? footerBg === true ? bg_img : getBgPath(footerBg) : ''
+      footer#footer(style=footer_bg)
+        !=partial('includes/footer', {}, {cache: true})
+
+    include ./rightside.pug
+    include ./additional-js.pug

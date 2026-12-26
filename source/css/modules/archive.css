@@ -1,0 +1,153 @@
+/* ============ 11 · Archive — trail timeline ============ */
+.article-sort-title {
+  padding-left: 24px !important;
+  color: var(--cl-ink) !important;
+  font-family: var(--cl-display);
+  font-weight: 700 !important;
+}
+
+.article-sort-title::before {
+  border: 3px solid var(--cl-coral) !important;
+  background: var(--cl-paper) !important;
+  left: -6px !important;
+}
+
+.article-sort-title::after {
+  display: none;
+}
+
+.article-sort {
+  margin-left: 6px;
+  padding-left: 24px !important;
+  border-left: 1px solid var(--cl-line) !important;
+}
+
+.article-sort-item {
+  position: relative;
+  margin: 0 0 10px;
+  padding: 14px 18px !important;
+  border: 1px solid transparent;
+  border-radius: 12px !important;
+  transition: all 0.24s ease !important;
+}
+
+.article-sort-item::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: -31px;
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid var(--cl-ink-3);
+  border-radius: 50%;
+  background: var(--cl-paper);
+  transform: translateY(-50%);
+  transition: background 0.22s ease, border-color 0.22s ease;
+}
+
+.article-sort-item:hover {
+  border-color: var(--cl-line-soft);
+  background: var(--cl-card) !important;
+  box-shadow: var(--cl-shadow-hover) !important;
+  transform: translateX(8px) !important;
+}
+
+.article-sort-item:hover::before {
+  border-color: var(--cl-coral);
+  background: var(--cl-coral);
+  box-shadow: 0 0 0 5px var(--cl-coral-tint), 0 0 14px rgba(193, 95, 60, 0.5);
+}
+
+.article-sort-item.year {
+  margin: 20px 0 14px;
+  padding: 4px 0 !important;
+  color: var(--cl-ink) !important;
+  font-family: var(--cl-display);
+  font-size: 1.6em !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em;
+}
+
+.article-sort-item.year:hover {
+  border-color: transparent;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.article-sort-item.year::before {
+  left: -30px;
+  width: 6px;
+  height: 6px;
+  border-color: var(--cl-coral);
+  background: var(--cl-coral);
+}
+
+.article-sort-item-img {
+  flex: 0 0 84px;
+  width: 84px !important;
+  height: 84px !important;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.article-sort-item-img img {
+  border-radius: 10px;
+  transition: transform 0.35s ease;
+}
+
+.article-sort-item:hover .article-sort-item-img img {
+  transform: scale(1.05);
+}
+
+.article-sort-item-info {
+  padding-left: 16px !important;
+}
+
+.article-sort-item-time {
+  color: var(--cl-ink-3) !important;
+  font-family: var(--cl-mono);
+  font-size: 12px !important;
+}
+
+.article-sort-item-time i {
+  color: var(--cl-ink-3);
+}
+
+.article-sort-item-title {
+  color: var(--cl-ink) !important;
+  font-weight: 600 !important;
+  line-height: 1.55 !important;
+  transition: color 0.2s ease !important;
+}
+
+.article-sort-item-title:hover {
+  color: var(--cl-coral) !important;
+  transform: none !important;
+}
+
+/* ============ 12 · Tag / category pages ============ */
+.tag-cloud-list a {
+  margin: 6px 8px;
+  transition: all 0.2s ease !important;
+}
+
+.tag-cloud-list a:hover {
+  color: var(--cl-coral) !important;
+  transform: none;
+}
+
+.category-lists .category-list a {
+  color: var(--cl-ink-2) !important;
+  transition: all 0.2s ease !important;
+}
+
+.category-lists .category-list a:hover {
+  color: var(--cl-coral) !important;
+}
+
+.category-lists .category-list .category-list-count {
+  color: var(--cl-ink-3);
+  font-family: var(--cl-mono);
+}
+

@@ -1,0 +1,148 @@
+/* ============================================================
+   旅行与生活 · 山月纸页 v4 (Paper & Moon)
+   ------------------------------------------------------------
+   One quiet design system for the whole blog, in the spirit of
+   Anthropic's editorial calm: warm paper, hairline borders,
+   generous whitespace, two inks (spruce green + terracotta),
+   LXGW WenKai for a travel-journal voice.
+   Sections:
+     01 Tokens            02 Butterfly variable bridge
+     03 Atmosphere        04 Navigation
+     05 Hero (home)       06 Banner pages (post/archive/…)
+     07 Home cards        08 Aside cards
+     09 Article           10 TOC
+     11 Archive trail     12 Tags / categories / pagination
+     13 Footer            14 Rightside / search / snackbar
+     15 Experience layer  16 Responsive
+     17 Accessibility
+   ============================================================ */
+
+/* ============ 01 · Design tokens ============ */
+:root {
+  /* paper */
+  --cl-paper: #fcfcf9;
+  --cl-paper-deep: #f3f2ec;
+  --cl-card: #ffffff;
+  --cl-veil: rgba(252, 252, 249, 0.88);
+  /* ink */
+  --cl-ink: #1f1e1d;
+  --cl-ink-2: #64615a;
+  --cl-ink-3: #9b968b;
+  /* hairlines */
+  --cl-line: rgba(31, 30, 29, 0.13);
+  --cl-line-soft: rgba(31, 30, 29, 0.07);
+  --cl-line-strong: rgba(31, 30, 29, 0.28);
+  /* hues — spruce is structure, terracotta is warmth */
+  --cl-pine: #3e6b54;
+  --cl-pine-deep: #2c5240;
+  --cl-pine-tint: rgba(62, 107, 84, 0.09);
+  --cl-coral: #c15f3c;
+  --cl-coral-deep: #a04a2c;
+  --cl-coral-tint: rgba(193, 95, 60, 0.1);
+  --cl-slate: #58708a;
+  --cl-slate-deep: #43596f;
+  --cl-slate-tint: rgba(88, 112, 138, 0.11);
+  --cl-umber: #8a6a52;
+  --cl-umber-deep: #6e5340;
+  --cl-umber-tint: rgba(138, 106, 82, 0.12);
+  /* elevation — barely there */
+  --cl-shadow-sm: 0 1px 2px rgba(31, 30, 29, 0.05);
+  --cl-shadow: 0 2px 12px rgba(31, 30, 29, 0.06);
+  --cl-shadow-hover: 0 12px 32px rgba(31, 30, 29, 0.09);
+  /* shape */
+  --cl-r-sm: 10px;
+  --cl-r: 16px;
+  --cl-r-lg: 22px;
+  /* motion — Emil Kowalski curves & durations */
+  --cl-ease-out: cubic-bezier(0.25, 1, 0.5, 1);
+  --cl-ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --cl-ease-spring: cubic-bezier(0.21, 1.02, 0.73, 1);
+  --cl-dur-fast: 150ms;
+  --cl-dur-base: 220ms;
+  --cl-dur-enter: 340ms;
+  /* type */
+  --cl-display: "LXGW WenKai", "LXGW WenKai GB", "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  --cl-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Consolas, monospace;
+  /* layout */
+  --page-wide-max: 1560px;
+  --page-wide-gap: 28px;
+  --aside-wide: 332px;
+  /* legacy aliases */
+  --blog-primary: var(--cl-pine);
+  --blog-secondary: var(--cl-slate);
+  --blog-accent: var(--cl-coral);
+  --blog-radius: var(--cl-r);
+  --text-primary: var(--cl-ink);
+  --text-secondary: var(--cl-ink-2);
+  --text-light: var(--cl-ink-3);
+}
+
+[data-theme="dark"] {
+  --cl-paper: #262624;
+  --cl-paper-deep: #1e1d1b;
+  --cl-card: #2e2c2a;
+  --cl-veil: rgba(38, 38, 36, 0.86);
+  --cl-ink: #e9e6de;
+  --cl-ink-2: #b4afa3;
+  --cl-ink-3: #8b8679;
+  --cl-line: rgba(233, 230, 222, 0.15);
+  --cl-line-soft: rgba(233, 230, 222, 0.08);
+  --cl-line-strong: rgba(233, 230, 222, 0.32);
+  --cl-pine: #8fbca3;
+  --cl-pine-deep: #b1d3c0;
+  --cl-pine-tint: rgba(143, 188, 163, 0.13);
+  --cl-coral: #db9670;
+  --cl-coral-deep: #e9b295;
+  --cl-coral-tint: rgba(219, 150, 112, 0.14);
+  --cl-slate: #93acc4;
+  --cl-slate-deep: #b4c7d9;
+  --cl-slate-tint: rgba(147, 172, 196, 0.13);
+  --cl-umber: #bc9e86;
+  --cl-umber-deep: #d2b9a5;
+  --cl-umber-tint: rgba(188, 158, 134, 0.14);
+  --cl-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --cl-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+  --cl-shadow-hover: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+
+/* ============ 02 · Butterfly variable bridge ============ */
+:root,
+[data-theme="dark"] {
+  --global-bg: var(--cl-paper);
+  --font-color: var(--cl-ink);
+  --card-bg: var(--cl-card);
+  --card-meta: var(--cl-ink-3);
+  --card-box-shadow: var(--cl-shadow-sm);
+  --card-hover-box-shadow: var(--cl-shadow-hover);
+  --btn-bg: var(--cl-pine);
+  --btn-color: #fff;
+  --btn-hover-color: var(--cl-coral);
+  --text-bg-hover: rgba(62, 107, 84, 0.85);
+  --text-highlight-color: var(--cl-ink);
+  --blockquote-bg: var(--cl-paper-deep);
+  --blockquote-color: var(--cl-ink-2);
+  --default-bg-color: var(--cl-pine);
+  --hr-border: var(--cl-line);
+  --hr-before-color: var(--cl-coral);
+  --search-bg: var(--cl-card);
+  --search-input-color: var(--cl-ink);
+  --search-a-color: var(--cl-ink);
+  --sidebar-bg: var(--cl-card);
+  --sidebar-menu-bg: var(--cl-paper-deep);
+  --toc-link-color: var(--cl-ink-2);
+  --pseudo-hover: var(--cl-coral);
+  --headline-presudo: var(--cl-ink-3);
+  --preloader-bg: #fcfcf9;
+  --light-grey: #f5f3ec;
+  --dark-grey: #c8c3b6;
+  --zoom-bg: var(--cl-paper);
+  --scrollbar-color: #cbc5b9;
+}
+
+[data-theme="dark"] {
+  --btn-color: #262624;
+  --text-bg-hover: rgba(143, 188, 163, 0.6);
+  --preloader-bg: #262624;
+  --scrollbar-color: #4c4a46;
+}
+

@@ -1,0 +1,46 @@
+.footprint-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin: 0 0 18px; color: var(--cl-ink-2); font-size: .88rem; }
+.footprint-toolbar button, .footprint-place button { min-height: 44px; padding: 8px 14px; border: 1px solid var(--cl-line); border-radius: var(--cl-r-sm, 10px); color: var(--cl-pine); background: var(--cl-card); font: inherit; font-size: 13px; cursor: pointer; transition: background .18s ease, border-color .18s ease; }
+.footprint-toolbar button:disabled, .footprint-place button:disabled { opacity: .5; cursor: default; }
+.footprint-toolbar button:focus-visible, .footprint-place button:focus-visible { outline: 2px solid var(--cl-pine); outline-offset: 3px; }
+.footprint-note { font-size: 13px; color: var(--cl-ink-2); line-height: 1.9; text-wrap: pretty; }
+.footprint-places { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 18px; margin-top: 24px; }
+.footprint-place { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 20px; border: 1px solid var(--cl-line-soft); border-radius: var(--cl-r, 16px); background: var(--cl-card); box-shadow: var(--cl-shadow-sm); }
+.footprint-place b { font-family: var(--cl-display); color: var(--cl-ink); font-size: 16px; line-height: 1.6; }
+.footprint-description { color: var(--cl-ink-2); font-size: 13px; }
+.footprint-state { display: inline-block; align-self: flex-start; width: fit-content; padding: 2px 9px; border-radius: var(--cl-r-sm, 10px); background: var(--cl-pine-tint); font-size: 12px; line-height: 1.8; color: var(--cl-pine); }
+.footprint-state--plan { color: var(--cl-coral); background: var(--cl-coral-tint); }
+.footprint-links { display: flex; flex-wrap: wrap; gap: 5px 14px; font-size: 13px; }
+.footprint-links a { color: var(--cl-coral) !important; }
+.footprint-place button { margin-top: auto; }
+#footprint-map { border-radius: var(--cl-r, 16px); box-shadow: var(--cl-shadow-sm); background: linear-gradient(110deg, var(--cl-paper-deep, #eee) 25%, var(--cl-card, #f7f6f1) 50%, var(--cl-paper-deep, #eee) 75%); background-size: 200% 100%; }
+#article-container #footprint-map img.leaflet-tile {
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+#footprint-map .leaflet-control-zoom { overflow: hidden; border: 1px solid var(--cl-line); border-radius: var(--cl-r-sm, 10px); box-shadow: var(--cl-shadow); }
+#footprint-map .leaflet-control-zoom a { width: 40px; height: 40px; line-height: 40px; background: var(--cl-card); color: var(--cl-ink) !important; border-color: var(--cl-line); }
+#footprint-map .leaflet-control-zoom a:focus-visible { outline: 2px solid var(--cl-pine); outline-offset: -3px; }
+#article-container #footprint-map .leaflet-control-zoom a, #article-container #footprint-map .leaflet-popup-close-button { text-decoration: none !important; background-image: none !important; }
+#footprint-map .leaflet-control-attribution { padding: 3px 8px; border-radius: 8px 0 0; background: var(--cl-card); color: var(--cl-ink-2); font-size: 11px; }
+#footprint-map .leaflet-control-attribution a { color: var(--cl-pine) !important; }
+#footprint-map .leaflet-popup-content { margin: 18px 22px 18px 18px; min-width: 170px; line-height: 1.8; }
+#footprint-map .leaflet-popup-close-button { width: 30px; height: 30px; line-height: 30px; border-radius: 8px; color: var(--cl-ink-2); }
+#footprint-map .leaflet-tooltip { padding: 6px 10px; border: 1px solid var(--cl-line); border-radius: 8px; background: var(--cl-card); color: var(--cl-ink); box-shadow: var(--cl-shadow-sm); }
+#footprint-map .leaflet-tooltip-left::before { border-left-color: var(--cl-card); }
+#footprint-map .leaflet-tooltip-right::before { border-right-color: var(--cl-card); }
+#footprint-map .footprint-marker--done { stroke: var(--cl-pine); fill: var(--cl-pine); }
+#footprint-map .footprint-marker--plan { stroke: var(--cl-coral); fill: var(--cl-card); }
+#footprint-map .fp-pop { gap: 8px; }
+#footprint-map .fp-pop .footprint-state--done { color: var(--cl-pine); }
+#footprint-map .fp-pop .footprint-state--plan { color: var(--cl-coral); }
+@media (hover: hover) {
+  .footprint-toolbar button:not(:disabled):hover, .footprint-place button:not(:disabled):hover { background: var(--cl-pine-tint); border-color: var(--cl-pine); }
+  #footprint-map .leaflet-control-zoom a:hover { background: var(--cl-paper-deep); }
+}
+@media (max-width: 560px) { .footprint-places { gap: 14px; } .footprint-place { padding: 18px; } }
+@media (prefers-reduced-motion: reduce) { .footprint-toolbar button, .footprint-place button { transition: none; } }
